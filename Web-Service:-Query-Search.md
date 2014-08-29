@@ -14,12 +14,13 @@ Here is a list of currently supported Query Search provider:
 
 ## Service
 
-http://localhost/cgi-bin/webso-services/harvester/QUERYSEARCH/get_querysearch.pl?query=ipad&typeQuery=google_news
+http://localhost/cgi-bin/webso-services/harvester/QUERYSEARCH/get_querysearch.pl?query=ipad&typeQuery=google_news&callback=bla
 
 ## Input:
 
 * query*: query to search
 * typeQuery*: type of the query see above for the full list
+* callback: string to identy the callback for jsonp support
 
 ## Output:
 
