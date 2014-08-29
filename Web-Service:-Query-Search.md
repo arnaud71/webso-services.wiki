@@ -91,3 +91,10 @@ http://localhost/cgi-bin/webso-services/harvester/QUERYSEARCH/get_querysearch.pl
 } 
 
 ```
+
+
+```
+{
+   "error" : "no query"
+}
+```
