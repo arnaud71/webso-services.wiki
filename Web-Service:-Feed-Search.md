@@ -1,3 +1,10 @@
+## Todo:
+
+* Clean some fields for feedly
+* Unify the description
+* Add others similar tools from other free API 
+
+
 ## Goal:
 
 Get a list of RSS feed for a specific query 
@@ -6,6 +13,8 @@ Here is a list of currently supported RSS Search provider:
 
 * Google feed
 * Feedly
+
+
 
 ## Service
 
@@ -18,6 +27,14 @@ http://localhost/cgi-bin/webso-services/harvester/RSS/get_list_rss.pl?callback=b
 * callback: string to identy the callback for jsonp support
 
 ## Output:
+
+* count : number of feeds found
+* res: list of feeds
+   * link: url of the Website which produce content of the feed 
+   * language: [en|fr|-, etc]
+   * url: Url of the feed
+   * title: Title of the feed
+   * ... others info from feedly which is not on Google 
 
 ```json
 {
