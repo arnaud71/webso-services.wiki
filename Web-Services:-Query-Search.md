@@ -1,4 +1,4 @@
-# Goal:
+## Goal:
 
 Get the result of a web search engine available as a RSS feed
 
@@ -12,18 +12,18 @@ Here is a list of currently supported Query Search provider:
 * bing_news
 * google_blog
 
-# Service
+## Service
 
 http://localhost/cgi-bin/webso-services/harvester/QUERYSEARCH/get_querysearch.pl?query=ipad&typeQuery=google_news
 
-# Input:
+## Input:
 
 * query*: query to search
 * typeQuery*: type of the query see above for the full list
 
-# Output:
+## Output:
 
-
+```json
 {
    "count" : 10,
    "res" : [
@@ -89,3 +89,5 @@ http://localhost/cgi-bin/webso-services/harvester/QUERYSEARCH/get_querysearch.pl
       }
    ]
 } 
+
+```
