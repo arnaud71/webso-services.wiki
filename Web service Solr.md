@@ -1,6 +1,5 @@
 
-
-
+```json
 angular.callbacks._2({
   "responseHeader":{
     "status":0,
@@ -245,3 +244,5 @@ angular.callbacks._2({
       "content_en":["Le bilan écologique des emballages de boissons est positif en Suisse."]},
     "d_8131a0595c3c41a04e1f8a1cdb0e2872":{
       "content_en":["Chaque agence a augmenté en moyenne de 2,9% ses recettes, à 4,7 millions de francs. Si les Suisses aiment toujours voir du pays, ils n&#x27;ont fait que 2,7 escapades de trois nuitées au moins, contre 2,8 l&#x27;année précédente."]}}})
+
+```
