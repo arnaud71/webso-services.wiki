@@ -1,0 +1,1 @@
+http://localhost/cgi-bin/webso-services/harvester/RSS/get_rss.pl?nb=3&crawl_link=false&url=http://www.tdg.ch/high-tech/rss.html
