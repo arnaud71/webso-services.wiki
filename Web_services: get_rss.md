@@ -20,7 +20,17 @@ http://localhost/cgi-bin/webso-services/harvester/RSS/get_rss.pl?nb=3&crawl_link
 * error: error message
 * code: http code return by the server
 * items: table of item
-   * link: url of the item
+   * common
+      * link: url of the item
+      * nb : indice number of the item 
+      * date : publication date if available
+      * meta_content : description of the item content if available
+      * title : title of the item
+   * specific to crawl_link
+      * content : content of the fetched link
+      * error_link : error message from fetched link in case of
+      * code_link : return http code from fetched link
+    
 
 for http://localhost/cgi-bin/webso-services/harvester/RSS/get_rss.pl?nb=3&crawl_link=false&url=http://www.tdg.ch/high-tech/rss.html
 
