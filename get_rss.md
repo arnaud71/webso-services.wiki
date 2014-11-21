@@ -1,5 +1,3 @@
-http://localhost/cgi-bin/webso-services/harvester/RSS/get_rss.pl?nb=3&crawl_link=false&url=http://www.tdg.ch/high-tech/rss.html
-
 ## Goal:
 
 Get content of RSS feed and possibility of each item link (by default) 
@@ -17,9 +15,12 @@ http://localhost/cgi-bin/webso-services/harvester/RSS/get_rss.pl?nb=3&crawl_link
 
 ## Output:
 
-* message : message corresponding to http code ('none' string if ok)
-* content: content of the page
+* count : return number of items
+* url: of the rss feed
+* error: error message
 * code: http code return by the server
+* items: table of item
+   * link: url of the item
 
 for http://localhost/cgi-bin/webso-services/harvester/RSS/get_rss.pl?nb=3&crawl_link=false&url=http://www.tdg.ch/high-tech/rss.html
 
