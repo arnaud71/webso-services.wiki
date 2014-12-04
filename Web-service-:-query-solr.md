@@ -34,3 +34,5 @@ angular.callbacks._d({
       }
    }
 });```
+
+Be carefull on fq query use AND not +
