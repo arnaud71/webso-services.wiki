@@ -1,10 +1,10 @@
 ## Goal:
 
-	Front-end to query solr
+ Query Solr undirectly to improve security
 
 ## Service:
 
-	webso-services/db/query.pl
+ webso-services/db/query.pl
 
 ## Input:
 
